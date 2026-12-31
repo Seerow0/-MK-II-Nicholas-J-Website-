@@ -1,13 +1,15 @@
 ---
 name: Coding
 tools: ["C#", Html, Markdown]
-image: "https://raw.githubusercontent.com/Seerow0/-MK-II-Nicholas-J-Website-/main/gifs/code-frustration(2).gif"
+image: "[https://raw.githubusercontent.com/Seerow0/-MK-II-Nicholas-J-Website-/main/gifs/code-frustration(2).gif](https://raw.githubusercontent.com/Seerow0/-MK-II-Nicholas-J-Website-/main/gifs/code-frustration(2).gif)"
 description: Unity Coding Scripts
 ---
 
 # Unity C# Scripts
 
-A collection of C# scripts I've written for Unity projects, organized by functionality.
+<a id="top"></a>
+
+A collection of C# scripts I've written for Unity projects, organized by functionality. Click any link below to jump straight to a script, or click **View Script** to expand/collapse the code.
 
 * TOC
 {:toc}
@@ -17,6 +19,9 @@ A collection of C# scripts I've written for Unity projects, organized by functio
 ## UI, Menus & Display
 
 ### Music Slider
+<details markdown="1">
+<summary>View Script (<code>ChangeMusicVolume.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -35,7 +40,14 @@ public class ChangeMusicVolume : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Pause Menu
+<details markdown="1">
+<summary>View Script (<code>PauseMenu.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -94,7 +106,14 @@ public class PauseMenu : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Main Menu
+<details markdown="1">
+<summary>View Script (<code>mainmenu.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -116,7 +135,14 @@ public class mainmenu : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Three Cameras Display
+<details markdown="1">
+<summary>View Script (<code>DisplayScript.cs</code>)</summary>
+
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -146,11 +172,18 @@ public class DisplayScript : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ---
 
 ## Audio
 
 ### Play Sound On Press
+<details markdown="1">
+<summary>View Script (<code>PlaySoundOnPress.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -177,7 +210,14 @@ public class PlaySoundOnPress : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Audio On Collision
+<details markdown="1">
+<summary>View Script (<code>AudioOnCollision.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -199,11 +239,18 @@ public class AudioOnCollision : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ---
 
 ## Scene Management
 
 ### Splash Sequence
+<details markdown="1">
+<summary>View Script (<code>SplashSequence.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -237,8 +284,15 @@ public class SplashSequence : MonoBehaviour {
 	}
 }
 ```
+
+</details>
+
+[↑ Back to top](#top)
 
 ### Splash Sequence VR
+<details markdown="1">
+<summary>View Script (<code>SplashSequence.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -273,7 +327,14 @@ public class SplashSequence : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Load Scene Delay
+<details markdown="1">
+<summary>View Script (<code>delayloadscene.cs</code>)</summary>
+
 ```csharp
 using UnityEngine;
 //using UnityEngine.SceneManagement;
@@ -300,7 +361,14 @@ public class delayloadscene : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Load Scene On Collision
+<details markdown="1">
+<summary>View Script (<code>loadsceneoncollision.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -325,7 +393,14 @@ public class loadsceneoncollision : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Reload On Death Collider
+<details markdown="1">
+<summary>View Script (<code>reloaddie.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -346,7 +421,14 @@ public class reloaddie : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Reload Alt
+<details markdown="1">
+<summary>View Script (<code>reloaddie1.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -367,7 +449,14 @@ public class reloaddie1 : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Target Next Scene
+<details markdown="1">
+<summary>View Script (<code>tutorialtargetnextscene.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -409,11 +498,18 @@ public class tutorialtargetnextscene : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ---
 
 ## Player, Health & Scoring
 
 ### Global Health
+<details markdown="1">
+<summary>View Script (<code>GlobalHealth.cs</code>)</summary>
+
 ```csharp
 //GLOBAL HEALTH
 using UnityEngine;
@@ -439,7 +535,14 @@ public class GlobalHealth : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Detect Hit
+<details markdown="1">
+<summary>View Script (<code>detecthit.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -474,7 +577,14 @@ public class detecthit : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Death Trigger
+<details markdown="1">
+<summary>View Script (<code>deathtrigger.cs</code>)</summary>
+
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -510,7 +620,14 @@ public class deathtrigger : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Respawn
+<details markdown="1">
+<summary>View Script (<code>respawn.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -528,7 +645,14 @@ public class respawn : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Collector
+<details markdown="1">
+<summary>View Script (<code>collector.cs</code>)</summary>
+
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -567,7 +691,14 @@ public class collector : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Final Obstacle Score Counter
+<details markdown="1">
+<summary>View Script (<code>FinalObstacleScore.cs</code>)</summary>
+
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -613,11 +744,18 @@ public class FinalObstacleScore : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ---
 
 ## AI & Combat
 
 ### AI Script 1
+<details markdown="1">
+<summary>View Script (<code>dmediumai.cs</code>)</summary>
+
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -710,7 +848,14 @@ public class dmediumai : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### AI Script 2 - Shark
+<details markdown="1">
+<summary>View Script (<code>sharkaiplay.cs</code>)</summary>
+
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -803,7 +948,14 @@ public class sharkaiplay : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### AI Script 3 - Spiders
+<details markdown="1">
+<summary>View Script (<code>spiderai.cs</code>)</summary>
+
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -896,7 +1048,14 @@ public class spiderai : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Enemy Destroy
+<details markdown="1">
+<summary>View Script (<code>enemydestroy.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -936,11 +1095,18 @@ public class enemydestroy : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ---
 
 ## Animation, Movement & Effects
 
 ### On Trigger
+<details markdown="1">
+<summary>View Script (<code>OnTrigger.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -960,7 +1126,14 @@ public class OnTrigger : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Roll Anim
+<details markdown="1">
+<summary>View Script (<code>Roll.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1002,7 +1175,14 @@ public class Roll : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Floater
+<details markdown="1">
+<summary>View Script (<code>Floater.cs</code>)</summary>
+
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -1038,7 +1218,14 @@ public class Floater : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Floater 2
+<details markdown="1">
+<summary>View Script (<code>Floater2.cs</code>)</summary>
+
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -1074,7 +1261,14 @@ public class Floater2 : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Rotate
+<details markdown="1">
+<summary>View Script (<code>rotate.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1090,7 +1284,14 @@ public class rotate : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Spin
+<details markdown="1">
+<summary>View Script (<code>spin.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1105,7 +1306,14 @@ public class spin : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Spin Sphere
+<details markdown="1">
+<summary>View Script (<code>spinsphere.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1120,7 +1328,14 @@ public class spinsphere : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Flickering Light
+<details markdown="1">
+<summary>View Script (<code>flickeringlight.cs</code>)</summary>
+
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -1148,11 +1363,18 @@ public class flickeringlight : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ---
 
 ## Spawning, Destruction & Utilities
 
 ### Time Destroy
+<details markdown="1">
+<summary>View Script (<code>DestroyByTime.cs</code>)</summary>
+
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -1168,7 +1390,14 @@ public class DestroyByTime : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Destroyer
+<details markdown="1">
+<summary>View Script (<code>destroyer.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1211,7 +1440,14 @@ public class destroyer : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Don't Destroy
+<details markdown="1">
+<summary>View Script (<code>dontdestroy.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using UnityEngine;
@@ -1228,7 +1464,14 @@ public class dontdestroy : MonoBehaviour {
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Explode
+<details markdown="1">
+<summary>View Script (<code>explode.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1260,7 +1503,14 @@ public class explode : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Spawn Fractured Object
+<details markdown="1">
+<summary>View Script (<code>spawnfracturedobject.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1288,7 +1538,14 @@ public class spawnfracturedobject : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Spawn Over Time
+<details markdown="1">
+<summary>View Script (<code>timespawn.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1318,7 +1575,14 @@ public class timespawn : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ### Wait (Coroutine)
+<details markdown="1">
+<summary>View Script (<code>wait.cs</code>)</summary>
+
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1346,8 +1610,12 @@ public class wait : MonoBehaviour
 }
 ```
 
+</details>
+
+[↑ Back to top](#top)
+
 ---
 
 <p class="text-center">
-  {% include elements/button.html link="https://nicholasjonathan.com/projects/" text="Previous Page" %}
+  {% include elements/button.html link="[https://nicholasjonathan.com/projects/](https://nicholasjonathan.com/projects/)" text="Previous Page" %}
 </p>
