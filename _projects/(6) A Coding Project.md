@@ -1,8 +1,3 @@
-Aha—my bad! The triple backticks (`````) inside the code blocks closed my outer Markdown box early, which broke it into pieces so you couldn't click **Copy** once for the whole thing.
-
-I wrapped the entire file in **four backticks** (``````) this time, so the whole thing stays inside one single copyable box:
-
-```markdown
 ---
 name: Coding
 tools: ["C#", Html, Markdown]
@@ -1470,5 +1465,3 @@ public class wait : MonoBehaviour
 <p class="text-center">
   {% include elements/button.html link="https://nicholasjonathan.com/projects/" text="Previous Page" %}
 </p>
-
-```
