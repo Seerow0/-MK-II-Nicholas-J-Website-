@@ -7,7 +7,7 @@ description: Unity Coding Scripts
 
 # Unity C# Scripts
 
-A collection of C# scripts I've written for Unity projects, organized by functionality. Click any script below to expand the code.
+A collection of C# scripts I've written for Unity projects, organized by functionality.
 
 * TOC
 {:toc}
@@ -16,9 +16,7 @@ A collection of C# scripts I've written for Unity projects, organized by functio
 
 ## UI, Menus & Display
 
-<details>
-<summary><strong>Music Slider</strong> (<code>ChangeMusicVolume.cs</code>)</summary>
-
+### Music Slider
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -36,11 +34,8 @@ public class ChangeMusicVolume : MonoBehaviour {
 	}
 }
 ```
-</details>
 
-<details>
-<summary><strong>Pause Menu</strong> (<code>PauseMenu.cs</code>)</summary>
-
+### Pause Menu
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -98,11 +93,8 @@ public class PauseMenu : MonoBehaviour {
 	}
 }
 ```
-</details>
 
-<details>
-<summary><strong>Main Menu</strong> (<code>mainmenu.cs</code>)</summary>
-
+### Main Menu
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -123,11 +115,8 @@ public class mainmenu : MonoBehaviour {
 	}
 }
 ```
-</details>
 
-<details>
-<summary><strong>Three Cameras Display</strong> (<code>DisplayScript.cs</code>)</summary>
-
+### Three Cameras Display
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -156,15 +145,12 @@ public class DisplayScript : MonoBehaviour
     }
 }
 ```
-</details>
 
 ---
 
 ## Audio
 
-<details>
-<summary><strong>Play Sound On Press</strong> (<code>PlaySoundOnPress.cs</code>)</summary>
-
+### Play Sound On Press
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -190,11 +176,8 @@ public class PlaySoundOnPress : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Audio On Collision</strong> (<code>AudioOnCollision.cs</code>)</summary>
-
+### Audio On Collision
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -215,15 +198,12 @@ public class AudioOnCollision : MonoBehaviour
     }
 }
 ```
-</details>
 
 ---
 
 ## Scene Management
 
-<details>
-<summary><strong>Splash Sequence</strong> (<code>SplashSequence.cs</code>)</summary>
-
+### Splash Sequence
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -257,11 +237,8 @@ public class SplashSequence : MonoBehaviour {
 	}
 }
 ```
-</details>
 
-<details>
-<summary><strong>Splash Sequence VR</strong> (<code>SplashSequence.cs</code>)</summary>
-
+### Splash Sequence VR
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -295,11 +272,8 @@ public class SplashSequence : MonoBehaviour {
 	}
 }
 ```
-</details>
 
-<details>
-<summary><strong>Load Scene Delay</strong> (<code>delayloadscene.cs</code>)</summary>
-
+### Load Scene Delay
 ```csharp
 using UnityEngine;
 //using UnityEngine.SceneManagement;
@@ -325,11 +299,8 @@ public class delayloadscene : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Load Scene On Collision</strong> (<code>loadsceneoncollision.cs</code>)</summary>
-
+### Load Scene On Collision
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -353,11 +324,8 @@ public class loadsceneoncollision : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Reload On Death Collider</strong> (<code>reloaddie.cs</code>)</summary>
-
+### Reload On Death Collider
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -377,11 +345,8 @@ public class reloaddie : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Reload Alt</strong> (<code>reloaddie1.cs</code>)</summary>
-
+### Reload Alt
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -401,11 +366,8 @@ public class reloaddie1 : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Target Next Scene</strong> (<code>tutorialtargetnextscene.cs</code>)</summary>
-
+### Target Next Scene
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -446,15 +408,12 @@ public class tutorialtargetnextscene : MonoBehaviour
     }
 }
 ```
-</details>
 
 ---
 
 ## Player, Health & Scoring
 
-<details>
-<summary><strong>Global Health</strong> (<code>GlobalHealth.cs</code>)</summary>
-
+### Global Health
 ```csharp
 //GLOBAL HEALTH
 using UnityEngine;
@@ -479,11 +438,8 @@ public class GlobalHealth : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Detect Hit</strong> (<code>detecthit.cs</code>)</summary>
-
+### Detect Hit
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -517,11 +473,8 @@ public class detecthit : MonoBehaviour {
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Death Trigger</strong> (<code>deathtrigger.cs</code>)</summary>
-
+### Death Trigger
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -556,11 +509,8 @@ public class deathtrigger : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Respawn</strong> (<code>respawn.cs</code>)</summary>
-
+### Respawn
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -577,11 +527,8 @@ public class respawn : MonoBehaviour {
 	}
 }
 ```
-</details>
 
-<details>
-<summary><strong>Collector</strong> (<code>collector.cs</code>)</summary>
-
+### Collector
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -619,11 +566,8 @@ public class collector : MonoBehaviour {
 	}
 }
 ```
-</details>
 
-<details>
-<summary><strong>Final Obstacle Score Counter</strong> (<code>FinalObstacleScore.cs</code>)</summary>
-
+### Final Obstacle Score Counter
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -668,15 +612,12 @@ public class FinalObstacleScore : MonoBehaviour {
 	}
 }
 ```
-</details>
 
 ---
 
 ## AI & Combat
 
-<details>
-<summary><strong>AI Script 1</strong> (<code>dmediumai.cs</code>)</summary>
-
+### AI Script 1
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -768,11 +709,8 @@ public class dmediumai : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>AI Script 2 - Shark</strong> (<code>sharkaiplay.cs</code>)</summary>
-
+### AI Script 2 - Shark
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -864,11 +802,8 @@ public class sharkaiplay : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>AI Script 3 - Spiders</strong> (<code>spiderai.cs</code>)</summary>
-
+### AI Script 3 - Spiders
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -960,11 +895,8 @@ public class spiderai : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Enemy Destroy</strong> (<code>enemydestroy.cs</code>)</summary>
-
+### Enemy Destroy
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1003,15 +935,12 @@ public class enemydestroy : MonoBehaviour
     }
 }
 ```
-</details>
 
 ---
 
 ## Animation, Movement & Effects
 
-<details>
-<summary><strong>On Trigger</strong> (<code>OnTrigger.cs</code>)</summary>
-
+### On Trigger
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1030,11 +959,8 @@ public class OnTrigger : MonoBehaviour {
 	}
 }
 ```
-</details>
 
-<details>
-<summary><strong>Roll Anim</strong> (<code>Roll.cs</code>)</summary>
-
+### Roll Anim
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1075,11 +1001,8 @@ public class Roll : MonoBehaviour {
 	}
 }
 ```
-</details>
 
-<details>
-<summary><strong>Floater</strong> (<code>Floater.cs</code>)</summary>
-
+### Floater
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -1114,11 +1037,8 @@ public class Floater : MonoBehaviour {
 	}
 }
 ```
-</details>
 
-<details>
-<summary><strong>Floater 2</strong> (<code>Floater2.cs</code>)</summary>
-
+### Floater 2
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -1153,11 +1073,8 @@ public class Floater2 : MonoBehaviour {
 	}
 }
 ```
-</details>
 
-<details>
-<summary><strong>Rotate</strong> (<code>rotate.cs</code>)</summary>
-
+### Rotate
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1172,11 +1089,8 @@ public class rotate : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Spin</strong> (<code>spin.cs</code>)</summary>
-
+### Spin
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1190,11 +1104,8 @@ public class spin : MonoBehaviour {
 	}
 }
 ```
-</details>
 
-<details>
-<summary><strong>Spin Sphere</strong> (<code>spinsphere.cs</code>)</summary>
-
+### Spin Sphere
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1208,11 +1119,8 @@ public class spinsphere : MonoBehaviour {
 	}
 }
 ```
-</details>
 
-<details>
-<summary><strong>Flickering Light</strong> (<code>flickeringlight.cs</code>)</summary>
-
+### Flickering Light
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -1239,15 +1147,12 @@ public class flickeringlight : MonoBehaviour
     }
 }
 ```
-</details>
 
 ---
 
 ## Spawning, Destruction & Utilities
 
-<details>
-<summary><strong>Time Destroy</strong> (<code>DestroyByTime.cs</code>)</summary>
-
+### Time Destroy
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -1262,11 +1167,8 @@ public class DestroyByTime : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Destroyer</strong> (<code>destroyer.cs</code>)</summary>
-
+### Destroyer
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1308,11 +1210,8 @@ public class destroyer : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Don't Destroy</strong> (<code>dontdestroy.cs</code>)</summary>
-
+### Don't Destroy
 ```csharp
 using System.Collections;
 using UnityEngine;
@@ -1328,11 +1227,8 @@ public class dontdestroy : MonoBehaviour {
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Explode</strong> (<code>explode.cs</code>)</summary>
-
+### Explode
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1363,11 +1259,8 @@ public class explode : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Spawn Fractured Object</strong> (<code>spawnfracturedobject.cs</code>)</summary>
-
+### Spawn Fractured Object
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1394,11 +1287,8 @@ public class spawnfracturedobject : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Spawn Over Time</strong> (<code>timespawn.cs</code>)</summary>
-
+### Spawn Over Time
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1427,11 +1317,8 @@ public class timespawn : MonoBehaviour
     }
 }
 ```
-</details>
 
-<details>
-<summary><strong>Wait (Coroutine)</strong> (<code>wait.cs</code>)</summary>
-
+### Wait (Coroutine)
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -1458,7 +1345,6 @@ public class wait : MonoBehaviour
     }
 }
 ```
-</details>
 
 ---
 
