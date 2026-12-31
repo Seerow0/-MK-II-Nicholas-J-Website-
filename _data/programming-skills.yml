@@ -1,9 +1,9 @@
 - name: C#
-  percentage: 65
+  percentage: 55
   color: primary 
   
 - name: Html
-  percentage: 70
+  percentage: 50
   color: secondary 
 
 - name: Manual Testing
@@ -12,11 +12,11 @@
 
 - name: SQL 
   percentage: 45
-  color: success
+  color: warning
 
 - name: Java 
-  percentage: 50
-  color: success 
+  percentage: 30
+  color: warning 
 
 
 
