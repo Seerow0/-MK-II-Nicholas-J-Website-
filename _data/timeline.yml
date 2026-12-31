@@ -4,41 +4,42 @@
   #from: 
   #to:
   #description: 
- 
-- title: Technology Assistant- NYPL Stavros Niarchos Foundation Library 
-  from: December 2022
-  to: Current
-  description: Responsible for supporting staff and patrons with computers, Internet, programs, and technological needs for a range of services. Coordinate with the SNFL tech team to ensure patron and staff needs are met.
   
-- title: Expense Clerk-Swiss Post Solutions
-  from: July 2022
-  to: August 2022
-  description: Contract Job- Utilizing excel and concur to process expense reports.
+- title: Information Assistant- New York Public Library  
+  from: May 2025
+  to: Current
+  description: Lead public programs, tech instruction, and community outreach while providing reference, circulation, and operational support to patrons.
+ 
+- title: Technology Assistant- New York Public Library  
+  from: December 2022
+  to: May 2025
+  description: Responsible for supporting staff and patrons with computers, internet, programs, and technological needs for a range of services.
+  
 
-- title: Data Entry-Aston Carter
+- title: Data Entry | Short Term Contracts (Swiss Post Solutions, Kroll) 
   from: May 2022
-  to: June 2022
+  to: August 2022
   description: Contract Job- Client and legal document processing. Data entry in excel spreadsheets.
   
 - title: Independent Contractor-Upwork
-  from: May 2021
-  to: April 2022
-  description: Contracted jobs with clients ranging from creative projects to technical assistance
+  from: Jan 2020
+  to: July 2022
+  description: Contracted jobs with clients ranging from creative projects to technical assistance.
 
 - title: Intern- Community Engagement-EGD Collective
-  from: Dec 2020
+  from: March 2020
   to: May 2021
   description: Setup and moderate exhibition event of artists and indie game developers. Contact vendors and artists. 
 
 - title: Intern- Software Quality Assurance Engineer
-  from: Aug 2015
-  to: Sep 2020
-  description: Manual testing, team meetings through slack, and manual data entry using tools such as Google Sheets and Airtable.
+  from: Aug 2020
+  to: March 2021
+  description: Manual testing for web and mobile apps, team meetings through slack, and some data entry.
 
-- title: BFA-Thesis
+- title: Bachelor of Fine Arts (BFA)
   from: Dec 2019
   to: 
-  description: 3 standalone simulations created in 3 month time span utilizing sound and atmospheric envirmoment to expand my senior thesis on the philosphy of Sigmund Freud. This project was tested and displayed with the HTC Vive virtual technology using Unity3D Software. 
+  description: Focused on digital and game design. For my senior thesis (Dec 2019), I built 3 standalone VR simulations in Unity3D in three months—using sound and atmosphere. This was inspired by Sigmund Freud's "The Interpretation of Dreams".   
   
 #example
 #- title:
