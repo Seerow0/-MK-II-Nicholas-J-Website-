@@ -1,19 +1,28 @@
 - name: Photoshop/Illustrator
-  percentage: 90
+  percentage: 80
   color: success
 
 - name: Unity 3D
-  percentage: 75
+  percentage: 65
   color: danger
 
 - name: Premiere Pro
-  percentage: 65
+  percentage: 50
   color: warning
 
-- name: Basic Excel/G-Sheets/Air Table
+- name: Excel/G-Sheets/Air Table
   percentage: 75
   color: info
 
 - name: TinkerCad
-  percentage: 85
+  percentage: 70
   color: info
+
+- name: 3D Printing
+  percentage: 75
+  color: info
+
+- name: Customer Service
+  percentage: 90
+  color: success
+
