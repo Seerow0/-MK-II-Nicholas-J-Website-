@@ -18,5 +18,10 @@
   percentage: 30
   color: warning 
 
+- name: Powershell 
+  percentage: 40
+  color: info 
 
-
+- name: Git 
+  percentage: 60
+  color: primary 
