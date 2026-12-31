@@ -1,7 +1,7 @@
 ---
 name: Coding
 tools: ["C#", Html, Markdown]
-image: "[https://raw.githubusercontent.com/Seerow0/-MK-II-Nicholas-J-Website-/main/gifs/code-frustration(2).gif](https://raw.githubusercontent.com/Seerow0/-MK-II-Nicholas-J-Website-/main/gifs/code-frustration(2).gif)"
+image: https://raw.githubusercontent.com/Seerow0/-MK-II-Nicholas-J-Website-/main/gifs/code-frustration(2).gif
 description: Unity Coding Scripts
 ---
 
