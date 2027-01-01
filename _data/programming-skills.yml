@@ -12,16 +12,16 @@
 
 - name: Html
   percentage: 50
-  color: secondary
+  color: primary
 
 - name: SQL
   percentage: 45
   color: warning
 
+- name: Powershell
+  percentage: 40
+  color: warning
+
 - name: Java
   percentage: 30
   color: warning
-
-- name: Powershell
-  percentage: 40
-  color: info
