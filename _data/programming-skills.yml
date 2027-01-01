@@ -1,27 +1,27 @@
-- name: C#
-  percentage: 55
-  color: primary 
-  
-- name: Html
-  percentage: 50
-  color: secondary 
-
 - name: Manual Testing
   percentage: 85
-  color: success 
+  color: success
 
-- name: SQL 
+- name: Git
+  percentage: 60
+  color: primary
+
+- name: C#
+  percentage: 55
+  color: primary
+
+- name: Html
+  percentage: 50
+  color: secondary
+
+- name: SQL
   percentage: 45
   color: warning
 
-- name: Java 
+- name: Java
   percentage: 30
-  color: warning 
+  color: warning
 
-- name: Powershell 
+- name: Powershell
   percentage: 40
-  color: info 
-
-- name: Git 
-  percentage: 60
-  color: primary 
+  color: info
