@@ -15,6 +15,6 @@ permalink: /resume/
 
 <!-- ![resume](https://github.com/user-attachments/assets/5e61e11a-cb6e-4b2e-a8dd-608e18b5fff9)-->
 
-<iframe src="{{ '/pdf/NicholasJ.pdf' | relative_url }}" width="100%" height="800px" style="border: none;">
+<iframe src="{{ '/pdf/NicholasJ.pdf' | relative_url }}#view=FitH" style="width: 100%; aspect-ratio: 8.5 / 11.6; border: none;">
   <p>Your browser doesn't support embedded PDFs. <a href="{{ '/pdf/NicholasJ.pdf' | relative_url }}">Download the PDF here</a>.</p>
 </iframe>
