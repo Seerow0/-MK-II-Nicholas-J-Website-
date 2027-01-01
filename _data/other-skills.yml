@@ -1,10 +1,10 @@
 - name: Customer Service
   percentage: 90
-  color: success
+  color: info
 
 - name: Photoshop/Illustrator
   percentage: 80
-  color: success
+  color: info
 
 - name: Excel/G-Sheets/Air Table
   percentage: 75
@@ -20,8 +20,8 @@
 
 - name: Unity 3D
   percentage: 65
-  color: info
+  color: light
 
 - name: Premiere Pro
   percentage: 50
-  color: primary
+  color: light
