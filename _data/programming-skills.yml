@@ -1,6 +1,6 @@
 - name: Manual Testing
   percentage: 85
-  color: success
+  color: primary
 
 - name: Git
   percentage: 60
@@ -12,16 +12,16 @@
 
 - name: Html
   percentage: 50
-  color: primary
+  color: secondary
 
 - name: SQL
   percentage: 45
-  color: warning
+  color: secondary
 
 - name: Powershell
   percentage: 40
-  color: warning
+  color: secondary
 
 - name: Java
   percentage: 30
-  color: warning
+  color: secondary
